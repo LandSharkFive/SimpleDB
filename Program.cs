@@ -28,7 +28,7 @@ internal static class Program
             bool duplicateInserted = FileUtil.InsertById(
                 peopleFile,
                 "1",
-                PersonHelper.Format(new Person(1, "Dup", "User", "", "", "", "", "", "")),
+                PersonHelper.Format(new Person(1, firstName: "Dupe", lastName: "User")),
                 allowDuplicate: false,
                 headerLine: PersonHelper.HeaderLine);
 

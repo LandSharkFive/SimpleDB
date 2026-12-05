@@ -25,7 +25,7 @@
             Phone = string.Empty;
         }
 
-        public Person(int id, string firstName, string lastName, string address, string city, string state, string country, string postalCode, string phone)
+        public Person(int id, string firstName = "", string lastName = "", string address = "", string city = "", string state = "", string country = "", string postalCode = "", string phone = "")
         {
             Id = id;
             FirstName = firstName;
