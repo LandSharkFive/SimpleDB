@@ -1,0 +1,8 @@
+Row count: 3 (duplicate rejected: True)
+Updated row 2: 2|Sam|Smith|42 Albemarle Way|New York|DC|US|23912|(433) 933-9343
+Sorted by ID:
+Skipped line 1: [Id|FirstName|LastName|Address|City|State|Country|PostalCode|Phone]
+  1: Bob Barker (Salt Lake)
+  2: Sam Smith (New York)
+  3: Barbera Walters (Dalewood)
+Count after deleting ID 3: 2
